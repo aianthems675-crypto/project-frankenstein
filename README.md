@@ -1,6 +1,6 @@
 # Project Frankenstein 3.0 for XenoAtlas
 
-[**Download Manager 3.0 and the player guide**](https://github.com/aianthems675-crypto/project-frankenstein/releases/latest) · [Older Windows installers](https://github.com/aianthems675-crypto/project-frankenstein/releases/tag/windows-2.2-mac-3.0)
+[**Download Manager 3.0 and the player guide**](https://github.com/NarsheArchives/project-frankenstein/releases/latest) · [Older Windows installers](https://github.com/NarsheArchives/project-frankenstein/releases/tag/windows-2.2-mac-3.0)
 
 Want just the dialogue boxes? Choose **Dialogue only**. To get the redesigned menus, shops and battle HUD while keeping the US script and normal progression, choose **Visual only** on Windows.
 
@@ -9,7 +9,7 @@ Want just the dialogue boxes? Choose **Dialogue only**. To get the redesigned me
 
 ## Choose your file
 
-Under **Assets** on the [latest release](https://github.com/aianthems675-crypto/project-frankenstein/releases/latest), choose the file for your platform. The automatic Source code downloads contain repository files only.
+Under **Assets** on the [latest release](https://github.com/NarsheArchives/project-frankenstein/releases/latest), choose the file for your platform. The automatic Source code downloads contain repository files only.
 
 | Your setup | File |
 | --- | --- |
@@ -36,6 +36,6 @@ Run Atlas with your own US discs first and quit. Extract the ZIP, open **Franken
 
 ## Older versions
 
-[Windows 2.2 for Atlas 1.1.3 and 2.1 for Atlas 1.1.1](https://github.com/aianthems675-crypto/project-frankenstein/releases/tag/windows-2.2-mac-3.0) remain available. Those versions use **Install.cmd**. See page 3 of the current guide.
+[Windows 2.2 for Atlas 1.1.3 and 2.1 for Atlas 1.1.1](https://github.com/NarsheArchives/project-frankenstein/releases/tag/windows-2.2-mac-3.0) remain available. Those versions use **Install.cmd**. See page 3 of the current guide.
 
 Independent fan project by Narshe Archives. Thanks to the XenoAtlas team. No game files or saves are included.
