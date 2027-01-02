@@ -1,53 +1,63 @@
-# Project Frankenstein for XenoAtlas
+# Project Frankenstein · Classic HD
 
-[**Windows Manager 3.1.2 + Gameplay 1.1.1**](https://github.com/NarsheArchives/project-frankenstein/releases/tag/v3.1.2) · [**Mac 3.0 dialogue preview**](https://github.com/NarsheArchives/project-frankenstein/releases/tag/v3.0) · [Older Windows installers](https://github.com/NarsheArchives/project-frankenstein/releases/tag/windows-2.2-mac-3.0)
+**An optional interface and gameplay overhaul for XenoAtlas.** Keep the original US script and normal progression, turn on just the dialogue boxes, or customize all 16 features.
 
-Windows Manager 3.1.2 recognizes **both fresh and updated Windows x64 copies of XenoAtlas 1.1.3** (build `46900a0a5`). If your fresh download has eight `base_` files in the packs folder, leave them as they are. If you updated Atlas, keep its matching update pack in place.
+[**Download Windows Manager 3.2.0**](https://github.com/NarsheArchives/project-frankenstein/releases/download/v3.2.0/Frankenstein-Windows-Manager-3.2.0.zip) · [**Step-by-step guide**](GUIDE.md) · [**Join XenoAtlas**](https://discord.gg/FR8VaptSW) · [**Mod discussion**](https://discord.com/channels/1548676814489124896/1586578310404513822)
 
-## Gear battle fix in Gameplay 1.1.1
-
-When the battle HUD replaces the original commands and results, Fast (FXAA) and Fine (SMAA) now skip hidden menu elements. This fixes the slowdown we reproduced when the Gear command wheel appeared. You can keep your anti-aliasing setting.
-
-**Already using Manager 3.1.2?** Download only [**Frankenstein-Gameplay-1.1.1.zip**](https://github.com/NarsheArchives/project-frankenstein/releases/download/v3.1.2/Frankenstein-Gameplay-1.1.1.zip). Leave it zipped. Close Atlas and open the installed manager. Select **Install gameplay ZIP**, choose the file and check for **1.1.1**. Select **Check game files**, then **Play**. You can update directly from 1.0.0 or 1.1.0. To undo an update, close Atlas and select **Roll back**.
-
-## New Windows installation
-
-Under **Assets**, choose Manager 3.1.2 and Gameplay 1.1.1. Skip the older 1.1.0 ZIP. Extract **Frankenstein-Windows-Manager-3.1.2.zip** and keep **Frankenstein-Gameplay-1.1.1.zip** zipped. The automatic source archives are for developers.
-
-1. Make a manual save, back up your data and close Atlas. Open **Frankenstein Manager.exe** in the extracted folder.
-2. Select the folder containing **XenoAtlas.exe** and choose your features. Use a new local destination such as `C:\Games\Frankenstein312`, outside Atlas, OneDrive and any existing Frankenstein installation.
-3. Choose **Install**. If you used **Install & play**, close the game after setup. Open the manager **inside the new installation**.
-4. Choose **Install gameplay ZIP** and select **Frankenstein-Gameplay-1.1.1.zip**. When it shows **1.1.1**, choose **Check game files**, then **Play**.
-
-**Coming from 3.0?** Keep your old folder until you confirm your progress. Only transfer matching manual memory cards through setup when offered. Autosaves and battle retries stay with the old version.
-
-**Visual only** keeps the US script and original progression. **Dialogue only** adds conversation windows and history. For just the battle interface, select **Custom** and enable only **Battle HUD and results**. These visual options can reuse a verified US import (5 GB free) or both original US BIN discs (7 GB). **Complete** adds the revised script, fixes and balance changes. It needs both original US BIN files, the conversion package and 10 GB free.
-
-## Also included from Gameplay 1.1.0
-
-- New emblems across menus, shops and battle commands, plus a clearer party switch screen.
-- Speaker tabs stay with the current line while you wait to advance dialogue.
-- Refined battle HP timing, five-digit Gear HP, Booster labels and reward totals for multi-digit gains and temporary HP bonuses.
-- The party Gear page shows the boarding controls. With Party and Journal enabled, press **L2 + R2** (LT + RT) together on the world map where boarding is allowed. From Party, **L2** opens the Journal and **R2** opens the Bestiary.
-
-The manager includes gameplay 1.0.0. Install the separate 1.1.1 ZIP for these changes. Your feature selections carry over.
-
-## Mac 3.0 dialogue preview
-
-Download **Frankenstein-Mac-Manager-3.0-Dialogue-Preview.zip** from [the 3.0 release](https://github.com/NarsheArchives/project-frankenstein/releases/tag/v3.0). This separate Apple Silicon preview supports Atlas 1.1.1 through 1.1.3. Run Atlas with your own US discs first and quit. Extract the ZIP, open **Frankenstein.app**, confirm your Atlas app, pick a mode and click **Open**. The unsigned preview includes dialogue, opacity and history with the original US script. Intel gameplay is unsupported.
-
-## File verification
-
-The Windows manager is unsigned. Keep your system protections enabled. The installed manager verifies the gameplay package signature before applying it.
-
-| Download | SHA-256 |
+| Your version | Choose this download |
 | --- | --- |
-| Manager 3.1.2 ZIP | `24e8edc8c99facbacedc5b806eec3375f37c1e811404aa54b3489d809816b5c3` |
-| Gameplay 1.1.1 ZIP | `adb97863a7a797cdf8ee5586943d84635b8e7e9452ff75abdd976f4fa1e8b90e` |
-| Previous Gameplay 1.1.0 ZIP | `aed00603dcad140dbdd24acae55aa9bf8358f15aa1fab31628c0b9795e22ec0f` |
+| Windows x64 · XenoAtlas 1.1.4 · build `a1181d6bb` | [Classic HD 3.2.0](https://github.com/NarsheArchives/project-frankenstein/releases/tag/v3.2.0) · One manager ZIP includes the current gameplay changes. |
+| Windows x64 · XenoAtlas 1.1.3 | [Manager 3.1.2 and Gameplay 1.1.1](https://github.com/NarsheArchives/project-frankenstein/releases/tag/v3.1.2) · [Installation steps](#earlier-releases) |
+| Apple Silicon Mac · XenoAtlas 1.1.1–1.1.3 | [Mac 3.0 dialogue preview](https://github.com/NarsheArchives/project-frankenstein/releases/tag/v3.0) · Dialogue, opacity and history only. |
 
-## Previous versions
+## Start playing on Windows 1.1.4
 
-[Windows Manager 3.0 and the 3.0 guide](https://github.com/NarsheArchives/project-frankenstein/releases/tag/v3.0) remain available. [Windows 2.2 for Atlas 1.1.3 and 2.1 for Atlas 1.1.1](https://github.com/NarsheArchives/project-frankenstein/releases/tag/windows-2.2-mac-3.0) use **Install.cmd**.
+1. Make a manual save and back it up. Close Atlas. Extract **Frankenstein-Windows-Manager-3.2.0.zip** and open **Frankenstein Manager.exe**.
+2. Select the folder containing **XenoAtlas.exe**. Fresh 1.1.4 downloads and supported Atlas-updated copies both work. Leave all the Atlas packs together.
+3. Choose a preset and a **new local destination** outside Atlas, OneDrive and any earlier Frankenstein installation. Select **Install & play**. Use the installed manager next time.
+4. Choose **Play** for the campaign. Use **Features & opacity** to change individual settings. Keep your previous installation until you’ve checked your progress.
 
-Independent fan project by Narshe Archives. Thanks to the XenoAtlas team. No game files or saves are included.
+**Gameplay 1.0.0 is expected on 3.2.0.** This is a new starting version for Atlas 1.1.4. Skip the older 3.1 gameplay ZIPs. Use the manager ZIP under Assets instead of GitHub’s automatic source archives.
+
+### Pick your setup
+
+| Preset | What changes |
+| --- | --- |
+| **Visual only** · default | Classic HD lettering, party menus, equipment, shopping, battles, results and dialogue. Keep the US story and normal progression. |
+| **Dialogue only** | Speaker tabs, adjustable opacity and conversation history. Press **L** or both bumpers to review recent dialogue. |
+| **Custom** | Control individual features. For the battle interface alone, start with Dialogue only, clear both switches in Custom and enable **Battle HUD and results**. |
+| **Complete** | Adds revised English, repairs, half encounters, adjusted rewards, reserve XP, treasure tracking, Journal, Bestiary and travel options. |
+
+Visual and dialogue presets can use a compatible Atlas US import. Complete needs both original US BIN files. The [setup guide](GUIDE.md) covers storage, cards and recovery.
+
+## Optional downloads
+
+**None of these are needed for Classic HD.** Join the [XenoAtlas Discord](https://discord.gg/FR8VaptSW) before opening the mod threads. The creators control availability. The manager does not download these extras.
+
+| Source | What to get |
+| --- | --- |
+| [SBX’s texture thread](https://discord.com/channels/1548676814489124896/1582905074483462266) | **SBX Core Beta 3** · `SBXcore.zip`. “SBX Classic” is the folder you build from three parts of Core. Follow the [exact folder steps](GUIDE.md#prepare-sbx-classic) before importing. |
+| [Vermili0n’s Xenogears HD 2.1](https://github.com/Vermili0n/xenogears-hd/releases/tag/2.1) | [Full XenogearsHD_pack.zip · 18.6 GB](https://pub-7ca2f046a4e84bbf8186e1c2ee412ace.r2.dev/v2.1/XenogearsHD_pack.zip). Keep it zipped. The small update and portable program are different files. |
+| [Tsunamods’ Echo-S XG thread](https://discord.com/channels/1548676814489124896/1582433376650924142) · [Tsunamods Community](https://discord.com/invite/tsunamods-community-277610501721030656) | `Tsunamods-Echo-S-XG.zip` · preview **2026.12.15.7**. Use **Install Echo-S**, then **Play Echo-S**. |
+
+**Mix textures** uses SBX for field characters, villagers and the battle party, and Verm for enemies and supported environments. It keeps original portraits and Gear models. Import the two prepared sources in the managed game, let Atlas finish, then close Atlas and select **Mix textures**. **Restore previous** brings back your earlier choices.
+
+**Echo-S** starts a separate demo with its own dialogue, names, voice timing and saves. It uses Classic HD dialogue boxes and history. The campaign’s texture mix and other gameplay features stay in the campaign. Only the listed preview has been tested.
+
+## Earlier releases
+
+**Windows 1.1.3** · [Manager 3.1.2](https://github.com/NarsheArchives/project-frankenstein/releases/download/v3.1.2/Frankenstein-Windows-Manager-3.1.2.zip) and [Gameplay 1.1.1](https://github.com/NarsheArchives/project-frankenstein/releases/download/v3.1.2/Frankenstein-Gameplay-1.1.1.zip) stay available. Extract the manager, install, close Atlas and select **Install gameplay ZIP** from the installed manager. Leave the gameplay ZIP compressed. Already on 3.1.2? Only the gameplay ZIP is needed for the Gear battle slowdown fix.
+
+**Apple Silicon** · Run Atlas 1.1.1–1.1.3 with your US discs first and quit. Extract [the Mac 3.0 dialogue preview](https://github.com/NarsheArchives/project-frankenstein/releases/download/v3.0/Frankenstein-Mac-Manager-3.0-Dialogue-Preview.zip), open **Frankenstein.app**, confirm your Atlas app, select a mode and click **Open**. The preview is unsigned. Intel gameplay is unsupported.
+
+[Windows 3.0 and guide](https://github.com/NarsheArchives/project-frankenstein/releases/tag/v3.0) · [Windows 2.2 and 2.1](https://github.com/NarsheArchives/project-frankenstein/releases/tag/windows-2.2-mac-3.0) · [All releases](https://github.com/NarsheArchives/project-frankenstein/releases)
+
+## Verify your download
+
+The Windows manager is unsigned. Compare the ZIP’s SHA-256 with the value below before opening it. Source for review is included in the manager ZIP.
+
+```text
+bcde6925df4b02f99e01f0be211a80d8b523331d4709e99513e23fc79e58de2a  Frankenstein-Windows-Manager-3.2.0.zip
+```
+
+Independent fan project by Narshe Archives. Thanks to the XenoAtlas team. No game files, saves, optional texture packs or voice recordings are included.
