@@ -33,7 +33,11 @@ Join the [XenoAtlas Discord](https://discord.gg/FR8VaptSW) first, then open the 
 
 ### Prepare SBX Classic
 
-1. Open [SBX’s texture thread](https://discord.com/channels/1548676814489124896/1582905074483462266) and look for **Core Beta 3**, named `SBXcore.zip`. The old Drive link has expired. Check the author’s current post for availability. The separate backgrounds archive is unnecessary.
+**Using Slimebuck’s current download?** [SBX.zip](https://drive.google.com/file/d/1SXBWY3-QxhYN4x1YWuzY6sVlZCr1PCAn/view) was listed as **Beta 5** on January 1, 2027. Follow [Slimebuck’s Atlas instructions](https://discord.com/channels/1548676814489124896/1582905074483462266) for standalone use. Keep it zipped and enable it in **Options → Lang & Mods → Mods**. Leave **Mix textures** off with Beta 5. Check the thread for version changes, as the author may reuse the same link.
+
+**Using the 3.2.0 texture mix?** This preset was tested with **SBX Core Beta 3** and **Verm 2.1**. The older Core link is offline. If you already have a working mix, keep both imports and their sources in place. Otherwise, skip this preset unless you have the original `SBXcore.zip`. Renaming the newer ZIP won’t produce the required import.
+
+1. Start with **Core Beta 3** (`SBXcore.zip`). The separate backgrounds archive is unnecessary.
 2. Extract the ZIP. Inside `SBXBETA3\SBXcore`, copy **field**, **sprites** and **battle** to a new empty folder named **SBX Classic**. Keep the original extraction untouched.
 3. Omit **battle\gears** from the copy. Keep **battle\effects**, **battle\enemies**, **battle\party** and the PNG directly inside **battle**. Leave **portraits** and **ui** out. This folder should have **1,635 files**.
 
@@ -66,7 +70,7 @@ Open **Play** in the installed manager. Enable **HD textures** and **HD sprites*
 
 ## Optional Echo-S demo
 
-1. Open [Tsunamods’ Echo-S XG thread on XenoAtlas](https://discord.com/channels/1548676814489124896/1582433376650924142). Look for **Tsunamods-Echo-S-XG.zip** preview **2026.12.15.7**. The [Tsunamods Community](https://discord.com/invite/tsunamods-community-277610501721030656) is another place to check availability. Keep the original ZIP intact. You can skip the separate launcher for this test.
+1. Open the [Echo-S XG demo announcement](https://discord.com/channels/1548676814489124896/1582433376650924142/1582559679073226843) in the XenoAtlas Discord. The **Download** link is for Tsunamods’ launcher package. For the Frankenstein importer, look for **Tsunamods-Echo-S-XG.zip** preview **2026.12.15.7**. The [Tsunamods Community](https://discord.com/invite/tsunamods-community-277610501721030656) is another place to check availability. Keep the original ZIP intact. You can skip the separate launcher for this test.
 2. Close Atlas. Choose **Install Echo-S** and select the ZIP and the folder containing both original US BIN files. Allow an extra **6 GiB**.
 3. Choose **Play Echo-S** and start a new game. The preview uses Tsunamods’ dialogue, names, recordings and page timing with Classic HD dialogue and conversation history. Only the demo’s content is voiced.
 4. Choose **Play** to return to the main campaign. The demo uses separate memory cards, autosaves and settings. The campaign’s texture mix, objectives, journal and balance settings stay in the campaign.

@@ -36,9 +36,10 @@ Visual and dialogue presets can use a compatible Atlas US import. Complete needs
 
 | Source | What to get |
 | --- | --- |
-| [SBX’s texture thread](https://discord.com/channels/1548676814489124896/1582905074483462266) | **SBX Core Beta 3** · `SBXcore.zip`. “SBX Classic” is the folder you build from three parts of Core. Follow the [exact folder steps](GUIDE.md#prepare-sbx-classic) before importing. |
+| [SBX.zip · Beta 5](https://drive.google.com/file/d/1SXBWY3-QxhYN4x1YWuzY6sVlZCr1PCAn/view) · [Slimebuck’s instructions](https://discord.com/channels/1548676814489124896/1582905074483462266) | For standalone use, enable the ZIP in Atlas. Leave **Mix textures** off with Beta 5. |
+| SBX Classic for **Mix textures** | Requires **Core Beta 3** (`SBXcore.zip`). The old link is offline. If you have Beta 3, follow the [folder steps](GUIDE.md#prepare-sbx-classic). Otherwise skip the preset. |
 | [Vermili0n’s Xenogears HD 2.1](https://github.com/Vermili0n/xenogears-hd/releases/tag/2.1) | [Full XenogearsHD_pack.zip · 18.6 GB](https://pub-7ca2f046a4e84bbf8186e1c2ee412ace.r2.dev/v2.1/XenogearsHD_pack.zip). Keep it zipped. The small update and portable program are different files. |
-| [Tsunamods’ Echo-S XG thread](https://discord.com/channels/1548676814489124896/1582433376650924142) · [Tsunamods Community](https://discord.com/invite/tsunamods-community-277610501721030656) | `Tsunamods-Echo-S-XG.zip` · preview **2026.12.15.7**. Use **Install Echo-S**, then **Play Echo-S**. |
+| [Echo-S XG demo announcement](https://discord.com/channels/1548676814489124896/1582433376650924142/1582559679073226843) · [Tsunamods Community](https://discord.com/invite/tsunamods-community-277610501721030656) | `Tsunamods-Echo-S-XG.zip` · preview **2026.12.15.7**. Use **Install Echo-S**, then **Play Echo-S**. |
 
 **Mix textures** uses SBX for field characters, villagers and the battle party, and Verm for enemies and supported environments. It keeps original portraits and Gear models. Import the two prepared sources in the managed game, let Atlas finish, then close Atlas and select **Mix textures**. **Restore previous** brings back your earlier choices.
 
